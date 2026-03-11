@@ -1,0 +1,22 @@
+[project]
+name = "winunix"
+version = "0.1.0"
+description = "UNIX commands running on Windows"
+requires-python = ">=3.10"
+dependencies = [
+    "pathlike-typing>=1.0.0",
+]
+authors = [
+    {name = "Маг Ильяс DOMA", email = "magilyas.doma.09@list.ru"}
+]
+
+[project.scripts]
+rm = "winunix.rm:main"
+
+[dependency-groups]
+dev = [
+    "build>=1.4.0",
+    "cython>=3.2.4",
+    "twine>=6.2.0",
+    "vermin>=1.8.0",
+]
