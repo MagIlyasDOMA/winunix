@@ -9,6 +9,29 @@ dependencies = [
 authors = [
     {name = "Маг Ильяс DOMA", email = "magilyas.doma.09@list.ru"}
 ]
+license = {text = "GPL-3.0-only"}
+
+classifiers = [
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: Microsoft :: Windows :: Windows 10",
+    "Operating System :: Microsoft :: Windows :: Windows 11",
+    "License :: OSI Approved :: GNU Affero General Public License v3",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Information Technology",
+    "Intended Audience :: System Administrators",
+    "Topic :: Utilities"
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/MagIlyasDOMA/winunix"
+"Bug Reports" = "https://github.com/MagIlyasDOMA/winunix"
+"Source" = "https://github.com/MagIlyasDOMA/winunix"
 
 [project.scripts]
 rm = "winunix.rm:main"

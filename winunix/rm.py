@@ -19,7 +19,7 @@ def main():
     parser.add_argument('--force', '-f', action='store_true')
 
     args = parser.parse_args()
-    rm(*args.files, recurse=args.recurse, force=args.force)
+    command(*args.files, recurse=args.recurse, force=args.force)
 
 
 if __name__ == '__main__': main()
